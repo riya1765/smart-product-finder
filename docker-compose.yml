@@ -1,0 +1,30 @@
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment:  # only reachable from this computer, so a simple password is fine
+      POSTGRES_USER: finder
+      POSTGRES_PASSWORD: finder
+      POSTGRES_DB: finder
+    ports: ["127.0.0.1:5432:5432"]
+    volumes:
+      - db-data:/var/lib/postgresql/data
+      - ./tests/create_test_db.sql:/docker-entrypoint-initdb.d/create_test_db.sql:ro
+    healthcheck:
+      # -h makes it wait for the final start, not the temporary one used during set-up.
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "finder"]
+      interval: 3s
+      retries: 20
+
+  app:
+    build: .
+    depends_on:
+      db: { condition: service_healthy }
+    environment:
+      DATABASE_URL: postgresql://finder:finder@db:5432/finder
+      SPF_LLM: ${SPF_LLM:-none}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+    ports: ["127.0.0.1:8000:8000"]
+    command: sh -c "python -m scripts.build_index --if-empty && uvicorn app.api:app --host 0.0.0.0 --port 8000"
+
+volumes:
+  db-data:
