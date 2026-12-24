@@ -1,0 +1,4033 @@
+{
+ "date": "2026-12-25",
+ "products": 5000,
+ "queries": 100,
+ "final_queries": 75,
+ "scored_queries": 64,
+ "marks_in_scored_queries": 663,
+ "marked_by": "openai/gpt-oss-120b",
+ "agreement": "Compared with 167 marks by a person: same mark 121 of 167 (72.5%), same decision on 'correct or not' 147 of 167 (88.0%), kappa 0.47.",
+ "machine": "Intel(R) Xeon(R) Processor @ 2.10GHz, Linux",
+ "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+ "reranker": "Xenova/ms-marco-MiniLM-L-6-v2",
+ "modes": {
+  "keyword": {
+   "hit_rate_at_5": 0.78125,
+   "mrr_at_5": 0.7427083333333333,
+   "ndcg_at_5": 0.7156907408066638,
+   "check_hits": {
+    "queries": 13,
+    "ai": 10,
+    "person": 11
+   },
+   "hits_by_type": {
+    "brand": [
+     13,
+     13
+    ],
+    "description": [
+     9,
+     13
+    ],
+    "hinglish": [
+     7,
+     12
+    ],
+    "limits": [
+     10,
+     13
+    ],
+    "spelling": [
+     11,
+     13
+    ]
+   },
+   "no_match_cut_off": 13.053327042162145,
+   "no_match_correct": [
+    8,
+    11
+   ],
+   "real_queries_refused": [
+    19,
+    64
+   ],
+   "outside_price_limit": [
+    0,
+    99
+   ],
+   "p50_ms": 8.01602099999954,
+   "p95_ms": 17.95466499999776,
+   "timed_searches": 400
+  },
+  "vector": {
+   "hit_rate_at_5": 0.78125,
+   "mrr_at_5": 0.7010416666666667,
+   "ndcg_at_5": 0.6931075913785167,
+   "check_hits": {
+    "queries": 13,
+    "ai": 11,
+    "person": 13
+   },
+   "hits_by_type": {
+    "brand": [
+     13,
+     13
+    ],
+    "description": [
+     8,
+     13
+    ],
+    "hinglish": [
+     6,
+     12
+    ],
+    "limits": [
+     12,
+     13
+    ],
+    "spelling": [
+     11,
+     13
+    ]
+   },
+   "no_match_cut_off": 0.5286087547804528,
+   "no_match_correct": [
+    9,
+    11
+   ],
+   "real_queries_refused": [
+    15,
+    64
+   ],
+   "outside_price_limit": [
+    0,
+    110
+   ],
+   "p50_ms": 8.818859000001567,
+   "p95_ms": 23.313692999998636,
+   "timed_searches": 400
+  },
+  "hybrid": {
+   "hit_rate_at_5": 0.796875,
+   "mrr_at_5": 0.7263020833333333,
+   "ndcg_at_5": 0.7235247732571811,
+   "check_hits": {
+    "queries": 13,
+    "ai": 11,
+    "person": 12
+   },
+   "hits_by_type": {
+    "brand": [
+     13,
+     13
+    ],
+    "description": [
+     9,
+     13
+    ],
+    "hinglish": [
+     7,
+     12
+    ],
+    "limits": [
+     11,
+     13
+    ],
+    "spelling": [
+     11,
+     13
+    ]
+   },
+   "no_match_cut_off": 0.4725998193025589,
+   "no_match_correct": [
+    8,
+    11
+   ],
+   "real_queries_refused": [
+    13,
+    64
+   ],
+   "outside_price_limit": [
+    0,
+    110
+   ],
+   "p50_ms": 13.237904999996886,
+   "p95_ms": 37.38143900000068,
+   "timed_searches": 400
+  },
+  "hybrid_rerank": {
+   "hit_rate_at_5": 0.828125,
+   "mrr_at_5": 0.78828125,
+   "ndcg_at_5": 0.7834508475555303,
+   "check_hits": {
+    "queries": 13,
+    "ai": 11,
+    "person": 12
+   },
+   "hits_by_type": {
+    "brand": [
+     13,
+     13
+    ],
+    "description": [
+     8,
+     13
+    ],
+    "hinglish": [
+     7,
+     12
+    ],
+    "limits": [
+     13,
+     13
+    ],
+    "spelling": [
+     12,
+     13
+    ]
+   },
+   "no_match_cut_off": -3.7670881748199463,
+   "no_match_correct": [
+    9,
+    11
+   ],
+   "real_queries_refused": [
+    15,
+    64
+   ],
+   "outside_price_limit": [
+    0,
+    110
+   ],
+   "p50_ms": 246.2318400000072,
+   "p95_ms": 370.43252899999857,
+   "timed_searches": 400
+  }
+ },
+ "per_query": [
+  {
+   "mode": "keyword",
+   "query": "Sony WH-CH520",
+   "id": "brand-04",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "boAt Rockerz headphones",
+   "id": "brand-05",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "samsung galaxy smartphone",
+   "id": "brand-06",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "Red Chief shoes",
+   "id": "brand-07",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "Lamy Safari pen",
+   "id": "brand-08",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "Durian 3 seater sofa",
+   "id": "brand-09",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "Canon EOS camera",
+   "id": "brand-10",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "thing to cut pizza slices",
+   "id": "description-04",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "bag to carry my things on a trekking trip",
+   "id": "description-05",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 0.6785815599127776,
+   "marks": [
+    2,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "wear on wrist to count my steps",
+   "id": "description-06",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "something to remove facial hair at home",
+   "id": "description-07",
+   "hit": 1.0,
+   "mrr": 0.5,
+   "ndcg": 0.35098520806348704,
+   "marks": [
+    0,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "bowl for feeding my puppy",
+   "id": "description-08",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "stickers to decorate a plain bedroom wall",
+   "id": "description-09",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "something to grow plants on my terrace",
+   "id": "description-10",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "laptop with 16 GB RAM under 70000",
+   "id": "limits-04",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "bluetooth keyboard under 2000",
+   "id": "limits-05",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "men casual shoes under 1000",
+   "id": "limits-06",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "smartwatch with calling under 2500",
+   "id": "limits-07",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "24 inch monitor under 12000",
+   "id": "limits-08",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "women handbag under 1500",
+   "id": "limits-09",
+   "hit": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg": 0.4468535299918564,
+   "marks": [
+    0,
+    0,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "tablet with 128 GB storage under 20000",
+   "id": "limits-10",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "basketbal",
+   "id": "spelling-04",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "umbrela for kids",
+   "id": "spelling-05",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 0.9790187994940358,
+   "marks": [
+    2,
+    2,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "lipstik",
+   "id": "spelling-06",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "trimer for men",
+   "id": "spelling-07",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "backpak for school",
+   "id": "spelling-08",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "moniter for computer",
+   "id": "spelling-09",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 0.5531464700081438,
+   "marks": [
+    2,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "perfum for men",
+   "id": "spelling-10",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "ladies ke liye chappal",
+   "id": "hinglish-05",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "kitchen ke liye chaku",
+   "id": "hinglish-06",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "nahane ka towel",
+   "id": "hinglish-07",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "papa ke liye shirt 1000 se kam",
+   "id": "hinglish-08",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "shaadi me pehenne ke liye jhumke",
+   "id": "hinglish-09",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": []
+  },
+  {
+   "mode": "keyword",
+   "query": "photo khichne wala camera",
+   "id": "hinglish-10",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "jbl headphones",
+   "id": "brand-11",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "redragon mechanical keyboard",
+   "id": "brand-12",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 0.9719643720954757,
+   "marks": [
+    2,
+    2,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "titan watch for men",
+   "id": "brand-13",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "lenovo tablet",
+   "id": "brand-14",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 0.830419897363192,
+   "marks": [
+    2,
+    2,
+    0,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "adidas basketball",
+   "id": "brand-15",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "nova electric kettle",
+   "id": "brand-16",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "machine to clean the car seats and sofa",
+   "id": "description-11",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "big soft cushion seat filled with beans",
+   "id": "description-12",
+   "hit": 1.0,
+   "mrr": 0.2,
+   "ndcg": 0.38685280723454163,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "something to protect my head while riding a bike",
+   "id": "description-13",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "device to press wrinkles out of clothes",
+   "id": "description-14",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "cream to protect skin from the sun",
+   "id": "description-15",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 0.7860137352654726,
+   "marks": [
+    2,
+    0,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "box to pack lunch for office",
+   "id": "description-16",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "led bulb under 300",
+   "id": "limits-11",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 0.8687949224876583,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "144hz monitor under 15000",
+   "id": "limits-12",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "gaming mouse under 500",
+   "id": "limits-13",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "curtains between 500 and 1000",
+   "id": "limits-14",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "photo frame under 500",
+   "id": "limits-15",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "smartphone with 8 GB RAM under 25000",
+   "id": "limits-16",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "matress single",
+   "id": "spelling-11",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "helmat",
+   "id": "spelling-12",
+   "hit": 1.0,
+   "mrr": 0.5,
+   "ndcg": 0.660839794726384,
+   "marks": [
+    0,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "pilow cover",
+   "id": "spelling-13",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 0.8687949224876583,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "screwdrivr set",
+   "id": "spelling-14",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "ladis kurti",
+   "id": "spelling-15",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "noise canceling hedphone",
+   "id": "spelling-16",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 0.5531464700081438,
+   "marks": [
+    2,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "chai banane ke liye kettle",
+   "id": "hinglish-11",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "kutte ke liye bed",
+   "id": "hinglish-12",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 0.8687949224876583,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    0
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "ghar sajane ke liye showpiece",
+   "id": "hinglish-13",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "200 rupaye tak ka coffee mug",
+   "id": "hinglish-14",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "keyword",
+   "query": "baarish ke liye chhata",
+   "id": "hinglish-15",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": []
+  },
+  {
+   "mode": "keyword",
+   "query": "ladkiyon ke liye jeans",
+   "id": "hinglish-16",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "Sony WH-CH520",
+   "id": "brand-04",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "boAt Rockerz headphones",
+   "id": "brand-05",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "samsung galaxy smartphone",
+   "id": "brand-06",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "Red Chief shoes",
+   "id": "brand-07",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "Lamy Safari pen",
+   "id": "brand-08",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "Durian 3 seater sofa",
+   "id": "brand-09",
+   "hit": 1.0,
+   "mrr": 0.25,
+   "ndcg": 0.2772734273550483,
+   "marks": [
+    0,
+    0,
+    0,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "Canon EOS camera",
+   "id": "brand-10",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "thing to cut pizza slices",
+   "id": "description-04",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "bag to carry my things on a trekking trip",
+   "id": "description-05",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.20088697795571053,
+   "marks": [
+    0,
+    1,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "wear on wrist to count my steps",
+   "id": "description-06",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "something to remove facial hair at home",
+   "id": "description-07",
+   "hit": 1.0,
+   "mrr": 0.25,
+   "ndcg": 0.42501747489323527,
+   "marks": [
+    1,
+    0,
+    0,
+    2,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "bowl for feeding my puppy",
+   "id": "description-08",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "stickers to decorate a plain bedroom wall",
+   "id": "description-09",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "something to grow plants on my terrace",
+   "id": "description-10",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "laptop with 16 GB RAM under 70000",
+   "id": "limits-04",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "bluetooth keyboard under 2000",
+   "id": "limits-05",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "men casual shoes under 1000",
+   "id": "limits-06",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "smartwatch with calling under 2500",
+   "id": "limits-07",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "24 inch monitor under 12000",
+   "id": "limits-08",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "women handbag under 1500",
+   "id": "limits-09",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "tablet with 128 GB storage under 20000",
+   "id": "limits-10",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 0.3391602052736162,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "basketbal",
+   "id": "spelling-04",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "umbrela for kids",
+   "id": "spelling-05",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 0.9072836011519267,
+   "marks": [
+    2,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "lipstik",
+   "id": "spelling-06",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "trimer for men",
+   "id": "spelling-07",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "backpak for school",
+   "id": "spelling-08",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "moniter for computer",
+   "id": "spelling-09",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "perfum for men",
+   "id": "spelling-10",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "ladies ke liye chappal",
+   "id": "hinglish-05",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "kitchen ke liye chaku",
+   "id": "hinglish-06",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "nahane ka towel",
+   "id": "hinglish-07",
+   "hit": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg": 0.2895983074958861,
+   "marks": [
+    0,
+    1,
+    2,
+    1,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "papa ke liye shirt 1000 se kam",
+   "id": "hinglish-08",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "shaadi me pehenne ke liye jhumke",
+   "id": "hinglish-09",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "photo khichne wala camera",
+   "id": "hinglish-10",
+   "hit": 1.0,
+   "mrr": 0.5,
+   "ndcg": 0.4912596920895759,
+   "marks": [
+    0,
+    2,
+    0,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "jbl headphones",
+   "id": "brand-11",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 0.8687949224876583,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "redragon mechanical keyboard",
+   "id": "brand-12",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 0.8399303495618898,
+   "marks": [
+    2,
+    2,
+    2,
+    0,
+    1
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "titan watch for men",
+   "id": "brand-13",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "lenovo tablet",
+   "id": "brand-14",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "adidas basketball",
+   "id": "brand-15",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "nova electric kettle",
+   "id": "brand-16",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "machine to clean the car seats and sofa",
+   "id": "description-11",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "big soft cushion seat filled with beans",
+   "id": "description-12",
+   "hit": 1.0,
+   "mrr": 0.2,
+   "ndcg": 0.38685280723454163,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "something to protect my head while riding a bike",
+   "id": "description-13",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "device to press wrinkles out of clothes",
+   "id": "description-14",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "cream to protect skin from the sun",
+   "id": "description-15",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "box to pack lunch for office",
+   "id": "description-16",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "led bulb under 300",
+   "id": "limits-11",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 0.8687949224876583,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "144hz monitor under 15000",
+   "id": "limits-12",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "gaming mouse under 500",
+   "id": "limits-13",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "curtains between 500 and 1000",
+   "id": "limits-14",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "photo frame under 500",
+   "id": "limits-15",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "smartphone with 8 GB RAM under 25000",
+   "id": "limits-16",
+   "hit": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg": 0.3065735963827292,
+   "marks": [
+    0,
+    0,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "matress single",
+   "id": "spelling-11",
+   "hit": 1.0,
+   "mrr": 0.5,
+   "ndcg": 0.38356636737133565,
+   "marks": [
+    0,
+    2,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "helmat",
+   "id": "spelling-12",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "pilow cover",
+   "id": "spelling-13",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "screwdrivr set",
+   "id": "spelling-14",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "ladis kurti",
+   "id": "spelling-15",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "noise canceling hedphone",
+   "id": "spelling-16",
+   "hit": 1.0,
+   "mrr": 0.5,
+   "ndcg": 0.773893196484256,
+   "marks": [
+    1,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "chai banane ke liye kettle",
+   "id": "hinglish-11",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "kutte ke liye bed",
+   "id": "hinglish-12",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "ghar sajane ke liye showpiece",
+   "id": "hinglish-13",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "200 rupaye tak ka coffee mug",
+   "id": "hinglish-14",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "baarish ke liye chhata",
+   "id": "hinglish-15",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "vector",
+   "query": "ladkiyon ke liye jeans",
+   "id": "hinglish-16",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "Sony WH-CH520",
+   "id": "brand-04",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "boAt Rockerz headphones",
+   "id": "brand-05",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "samsung galaxy smartphone",
+   "id": "brand-06",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "Red Chief shoes",
+   "id": "brand-07",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "Lamy Safari pen",
+   "id": "brand-08",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "Durian 3 seater sofa",
+   "id": "brand-09",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 0.8539316501572936,
+   "marks": [
+    2,
+    2,
+    2,
+    0,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "Canon EOS camera",
+   "id": "brand-10",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "thing to cut pizza slices",
+   "id": "description-04",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "bag to carry my things on a trekking trip",
+   "id": "description-05",
+   "hit": 1.0,
+   "mrr": 0.5,
+   "ndcg": 0.4831997615081,
+   "marks": [
+    0,
+    2,
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "wear on wrist to count my steps",
+   "id": "description-06",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "something to remove facial hair at home",
+   "id": "description-07",
+   "hit": 1.0,
+   "mrr": 0.25,
+   "ndcg": 0.23958467719708867,
+   "marks": [
+    0,
+    0,
+    0,
+    2,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "bowl for feeding my puppy",
+   "id": "description-08",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "stickers to decorate a plain bedroom wall",
+   "id": "description-09",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "something to grow plants on my terrace",
+   "id": "description-10",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "laptop with 16 GB RAM under 70000",
+   "id": "limits-04",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "bluetooth keyboard under 2000",
+   "id": "limits-05",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "men casual shoes under 1000",
+   "id": "limits-06",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "smartwatch with calling under 2500",
+   "id": "limits-07",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "24 inch monitor under 12000",
+   "id": "limits-08",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "women handbag under 1500",
+   "id": "limits-09",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "tablet with 128 GB storage under 20000",
+   "id": "limits-10",
+   "hit": 1.0,
+   "mrr": 0.2,
+   "ndcg": 0.1312050775123418,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "basketbal",
+   "id": "spelling-04",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "umbrela for kids",
+   "id": "spelling-05",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 0.9072836011519267,
+   "marks": [
+    2,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "lipstik",
+   "id": "spelling-06",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "trimer for men",
+   "id": "spelling-07",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "backpak for school",
+   "id": "spelling-08",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "moniter for computer",
+   "id": "spelling-09",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "perfum for men",
+   "id": "spelling-10",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "ladies ke liye chappal",
+   "id": "hinglish-05",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "kitchen ke liye chaku",
+   "id": "hinglish-06",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "nahane ka towel",
+   "id": "hinglish-07",
+   "hit": 1.0,
+   "mrr": 0.5,
+   "ndcg": 0.660839794726384,
+   "marks": [
+    1,
+    2,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "papa ke liye shirt 1000 se kam",
+   "id": "hinglish-08",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "shaadi me pehenne ke liye jhumke",
+   "id": "hinglish-09",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "photo khichne wala camera",
+   "id": "hinglish-10",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "jbl headphones",
+   "id": "brand-11",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "redragon mechanical keyboard",
+   "id": "brand-12",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "titan watch for men",
+   "id": "brand-13",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "lenovo tablet",
+   "id": "brand-14",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "adidas basketball",
+   "id": "brand-15",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "nova electric kettle",
+   "id": "brand-16",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "machine to clean the car seats and sofa",
+   "id": "description-11",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "big soft cushion seat filled with beans",
+   "id": "description-12",
+   "hit": 1.0,
+   "mrr": 0.2,
+   "ndcg": 0.38685280723454163,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "something to protect my head while riding a bike",
+   "id": "description-13",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "device to press wrinkles out of clothes",
+   "id": "description-14",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "cream to protect skin from the sun",
+   "id": "description-15",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "box to pack lunch for office",
+   "id": "description-16",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "led bulb under 300",
+   "id": "limits-11",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "144hz monitor under 15000",
+   "id": "limits-12",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "gaming mouse under 500",
+   "id": "limits-13",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "curtains between 500 and 1000",
+   "id": "limits-14",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "photo frame under 500",
+   "id": "limits-15",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "smartphone with 8 GB RAM under 25000",
+   "id": "limits-16",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "matress single",
+   "id": "spelling-11",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 0.6992148198508502,
+   "marks": [
+    2,
+    2,
+    0,
+    2,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "helmat",
+   "id": "spelling-12",
+   "hit": 1.0,
+   "mrr": 0.3333333333333333,
+   "ndcg": 0.3007851801491499,
+   "marks": [
+    0,
+    0,
+    2,
+    0,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "pilow cover",
+   "id": "spelling-13",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "screwdrivr set",
+   "id": "spelling-14",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "ladis kurti",
+   "id": "spelling-15",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "noise canceling hedphone",
+   "id": "spelling-16",
+   "hit": 1.0,
+   "mrr": 0.5,
+   "ndcg": 0.6426881189719142,
+   "marks": [
+    1,
+    2,
+    2,
+    2,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "chai banane ke liye kettle",
+   "id": "hinglish-11",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "kutte ke liye bed",
+   "id": "hinglish-12",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "ghar sajane ke liye showpiece",
+   "id": "hinglish-13",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "200 rupaye tak ka coffee mug",
+   "id": "hinglish-14",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "baarish ke liye chhata",
+   "id": "hinglish-15",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "query": "ladkiyon ke liye jeans",
+   "id": "hinglish-16",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "Sony WH-CH520",
+   "id": "brand-04",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "boAt Rockerz headphones",
+   "id": "brand-05",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "samsung galaxy smartphone",
+   "id": "brand-06",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "Red Chief shoes",
+   "id": "brand-07",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "Lamy Safari pen",
+   "id": "brand-08",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "Durian 3 seater sofa",
+   "id": "brand-09",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "Canon EOS camera",
+   "id": "brand-10",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "thing to cut pizza slices",
+   "id": "description-04",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "bag to carry my things on a trekking trip",
+   "id": "description-05",
+   "hit": 1.0,
+   "mrr": 0.25,
+   "ndcg": 0.3896932134018963,
+   "marks": [
+    0,
+    1,
+    1,
+    2,
+    1
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "wear on wrist to count my steps",
+   "id": "description-06",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "something to remove facial hair at home",
+   "id": "description-07",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 0.5562983930884396,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "bowl for feeding my puppy",
+   "id": "description-08",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "stickers to decorate a plain bedroom wall",
+   "id": "description-09",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "something to grow plants on my terrace",
+   "id": "description-10",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "laptop with 16 GB RAM under 70000",
+   "id": "limits-04",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "bluetooth keyboard under 2000",
+   "id": "limits-05",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "men casual shoes under 1000",
+   "id": "limits-06",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "smartwatch with calling under 2500",
+   "id": "limits-07",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "24 inch monitor under 12000",
+   "id": "limits-08",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "women handbag under 1500",
+   "id": "limits-09",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "tablet with 128 GB storage under 20000",
+   "id": "limits-10",
+   "hit": 1.0,
+   "mrr": 0.5,
+   "ndcg": 0.660839794726384,
+   "marks": [
+    0,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "basketbal",
+   "id": "spelling-04",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "umbrela for kids",
+   "id": "spelling-05",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "lipstik",
+   "id": "spelling-06",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "trimer for men",
+   "id": "spelling-07",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "backpak for school",
+   "id": "spelling-08",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "moniter for computer",
+   "id": "spelling-09",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "perfum for men",
+   "id": "spelling-10",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "ladies ke liye chappal",
+   "id": "hinglish-05",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "kitchen ke liye chaku",
+   "id": "hinglish-06",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "nahane ka towel",
+   "id": "hinglish-07",
+   "hit": 1.0,
+   "mrr": 0.5,
+   "ndcg": 0.30641074051954365,
+   "marks": [
+    0,
+    2,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "papa ke liye shirt 1000 se kam",
+   "id": "hinglish-08",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "shaadi me pehenne ke liye jhumke",
+   "id": "hinglish-09",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "photo khichne wala camera",
+   "id": "hinglish-10",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 0.8687949224876583,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "jbl headphones",
+   "id": "brand-11",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "redragon mechanical keyboard",
+   "id": "brand-12",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 0.9719643720954757,
+   "marks": [
+    2,
+    2,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "titan watch for men",
+   "id": "brand-13",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "lenovo tablet",
+   "id": "brand-14",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "adidas basketball",
+   "id": "brand-15",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "nova electric kettle",
+   "id": "brand-16",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "machine to clean the car seats and sofa",
+   "id": "description-11",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "big soft cushion seat filled with beans",
+   "id": "description-12",
+   "hit": 1.0,
+   "mrr": 0.2,
+   "ndcg": 0.38685280723454163,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "something to protect my head while riding a bike",
+   "id": "description-13",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "device to press wrinkles out of clothes",
+   "id": "description-14",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "cream to protect skin from the sun",
+   "id": "description-15",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "box to pack lunch for office",
+   "id": "description-16",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "led bulb under 300",
+   "id": "limits-11",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "144hz monitor under 15000",
+   "id": "limits-12",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "gaming mouse under 500",
+   "id": "limits-13",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "curtains between 500 and 1000",
+   "id": "limits-14",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "photo frame under 500",
+   "id": "limits-15",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "smartphone with 8 GB RAM under 25000",
+   "id": "limits-16",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "matress single",
+   "id": "spelling-11",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "helmat",
+   "id": "spelling-12",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "pilow cover",
+   "id": "spelling-13",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "screwdrivr set",
+   "id": "spelling-14",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "ladis kurti",
+   "id": "spelling-15",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "noise canceling hedphone",
+   "id": "spelling-16",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "chai banane ke liye kettle",
+   "id": "hinglish-11",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "kutte ke liye bed",
+   "id": "hinglish-12",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "ghar sajane ke liye showpiece",
+   "id": "hinglish-13",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "200 rupaye tak ka coffee mug",
+   "id": "hinglish-14",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "baarish ke liye chhata",
+   "id": "hinglish-15",
+   "hit": 0.0,
+   "mrr": 0.0,
+   "ndcg": 0.0,
+   "marks": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "mode": "hybrid_rerank",
+   "query": "ladkiyon ke liye jeans",
+   "id": "hinglish-16",
+   "hit": 1.0,
+   "mrr": 1.0,
+   "ndcg": 1.0,
+   "marks": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "products": 4175,
+ "queries": 48,
+ "hit_rate_at_5": {
+  "keyword": 0.9583333333333334,
+  "vector": 0.9375,
+  "hybrid": 0.9791666666666666,
+  "hybrid_rerank": 0.9583333333333334
+ }
+}
