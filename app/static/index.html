@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Product Finder</title>
+<style>
+  :root { --bg:#f7f7f5; --card:#fff; --ink:#1d1d1b; --muted:#6b6b66; --line:#e3e2dd; --accent:#2f6fde; --good:#1f8a4c; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#151514; --card:#1f1f1d; --ink:#ececea; --muted:#9a9a94; --line:#33332f; --accent:#7aa6ff; --good:#5fcf8f; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width:1100px; margin:0 auto; padding:24px 16px 60px; }
+  h1 { margin:0 0 4px; font-size:24px; }
+  .sub { color:var(--muted); margin:0 0 20px; }
+  form { display:flex; gap:8px; flex-wrap:wrap; }
+  input[type=text] { flex:1 1 320px; padding:11px 14px; border:1px solid var(--line); border-radius:10px; background:var(--card); color:var(--ink); font-size:15px; }
+  button { padding:11px 16px; border-radius:10px; border:1px solid var(--line); background:var(--card); color:var(--ink); cursor:pointer; font-size:14px; }
+  button.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .examples { margin:10px 0 18px; display:flex; flex-wrap:wrap; gap:6px; }
+  .examples button { padding:4px 10px; font-size:13px; border-radius:999px; color:var(--muted); }
+  .meta { color:var(--muted); font-size:13px; margin-bottom:10px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:12px; }
+  .col { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; min-width:0; }
+  .col h3 { margin:0 0 8px; font-size:14px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
+  .item { padding:8px 0; border-top:1px solid var(--line); }
+  .item:first-of-type { border-top:0; }
+  .name { font-weight:600; }
+  .small { color:var(--muted); font-size:12.5px; }
+  .row { display:flex; justify-content:space-between; gap:12px; }
+  .price { font-weight:600; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .item { overflow-wrap:anywhere; }
+  .empty { color:var(--muted); font-style:italic; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Smart Product Finder</h1>
+  <p class="sub">Describe what you need in your own words. Try a price limit too, like "under 1500" or "1500 se kam".</p>
+
+  <form id="f">
+    <input id="q" type="text" aria-label="What are you looking for?" placeholder="e.g. light laptop for college under 50k" minlength="2" maxlength="200" required autofocus>
+    <button class="primary" type="submit">Search</button>
+    <button type="button" id="cmp">Compare search methods</button>
+  </form>
+  <div class="examples" id="ex"></div>
+
+  <div id="out" role="status"></div>
+</main>
+<script>
+const EXAMPLES = [
+  "light laptop for college under 50k",
+  "wireless earbuds under 2000 rated 4+",
+  "gift for a baby",
+  "500 se kam wali tshirt",
+  "cotton bedsheet under 1000",
+];
+const LABELS = { keyword: "Keyword (BM25)", vector: "Vector", hybrid: "Hybrid (RRF)", hybrid_rerank: "Hybrid + reranker" };
+const $ = (s) => document.querySelector(s);
+const rupees = (p) => "₹" + p.toLocaleString("en-IN");
+
+// textContent (never innerHTML) so a product name cannot run code on the page.
+function el(tag, className, ...children) {
+  const node = document.createElement(tag);
+  node.className = className;
+  node.append(...children);
+  return node;
+}
+
+function item(p, reason) {
+  const facts = [p.category_path, p.rating && `rated ${p.rating}`, p.source].filter(Boolean).join(" · ");
+  const node = el("div", "item", el("div", "row", el("span", "name", p.name), el("span", "price", rupees(p.price))));
+  if (reason) node.append(el("div", "", reason));
+  node.append(el("div", "small", facts));
+  return node;
+}
+
+function understood(u) {
+  const parts = [`Looking for “${u.text}”`];
+  if (u.min_price !== null) parts.push("from " + rupees(u.min_price));
+  if (u.max_price !== null) parts.push("up to " + rupees(u.max_price));
+  if (u.min_rating !== null) parts.push(`rated ${u.min_rating} or more`);
+  if (u.brand) parts.push("brand " + u.brand);
+  if (u.category) parts.push("in " + u.category);
+  return parts.join(", ");
+}
+
+async function get(path) {
+  const response = await fetch(path + "?q=" + encodeURIComponent($("#q").value.trim()));
+  const body = await response.json();
+  if (response.ok) return body;
+  throw new Error(typeof body.detail === "string" ? body.detail : "Please type between 2 and 200 characters.");
+}
+
+async function show(path, render) {
+  if (!$("#f").reportValidity()) return;
+  $("#out").replaceChildren(el("p", "meta", "Searching…"));
+  try {
+    $("#out").replaceChildren(...render(await get(path)));
+  } catch (error) {
+    const offline = error instanceof TypeError || error instanceof SyntaxError;
+    $("#out").replaceChildren(el("p", "empty", offline ? "The search did not go through. Please try again." : error.message));
+  }
+}
+
+const search = () => show("search", (body) => {
+  const nodes = [el("p", "meta", body.message || understood(body.understood))];
+  if (body.results.length) nodes.push(el("div", "col", ...body.results.map((r) => item(r.product, r.reason))));
+  return nodes;
+});
+
+const compare = () => show("compare", (body) => [el("div", "grid", ...Object.entries(body).map(([method, products]) =>
+  el("div", "col", el("h3", "", LABELS[method]), ...(products.length ? products.map((p) => item(p)) : [el("p", "empty", "no results")]))))]);
+
+for (const text of EXAMPLES) {
+  const button = el("button", "", text);
+  button.type = "button";
+  button.onclick = () => { $("#q").value = text; search(); };
+  $("#ex").append(button);
+}
+$("#f").onsubmit = (event) => { event.preventDefault(); search(); };
+$("#cmp").onclick = compare;
+</script>
+</body>
+</html>
