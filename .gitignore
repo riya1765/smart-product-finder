@@ -1,0 +1,13 @@
+.models/
+data/raw/
+# Licence is "Other", so this file stays on your computer (see data/README.md)
+data/products_recent.jsonl
+.ruff_cache/
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+.pytest_cache/
+eval/label.html
+eval/to_label.csv
