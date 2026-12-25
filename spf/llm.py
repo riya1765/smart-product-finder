@@ -22,7 +22,7 @@ def get_llm(provider: str | None = None, model: str | None = None):
     if provider == "groq":
         from langchain_groq import ChatGroq  # free tier, needs GROQ_API_KEY
 
-        return ChatGroq(model=model, temperature=0, timeout=15)
+        return ChatGroq(model=model, temperature=0, timeout=15, reasoning_effort="low")
     if provider == "openai":
         from langchain_openai import ChatOpenAI  # needs OPENAI_API_KEY
 
