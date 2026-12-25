@@ -29,3 +29,17 @@ jobs:
         run: |
           python -m scripts.build_index
           python -m eval.check_quality
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build the image and start the app with its database
+        run: docker compose up --build --detach
+      - name: The app in the container must answer a search
+        run: |
+          for i in $(seq 60); do curl -sf localhost:8000/health && break; sleep 5; done
+          curl -sf "localhost:8000/search?q=red+shoes+under+1000" | python3 -c "import json, sys; r = json.load(sys.stdin)['results']; print(len(r), 'results'); assert r and all(x['product']['price'] <= 1000 for x in r)"
+          docker stats --no-stream
+      - if: failure()
+        run: docker compose logs
