@@ -14,4 +14,5 @@ ENV HF_HUB_OFFLINE=1
 COPY . .
 RUN chmod -R a+rX /app
 USER nobody
-CMD ["uvicorn", "app.api:app", "--host", "0.0.0.0", "--port", "8000"]
+# A host such as Render chooses the port. The proxy headers carry the visitor's address, which the rate limit needs.
+CMD ["sh", "-c", "exec uvicorn app.api:app --host 0.0.0.0 --port ${PORT:-8000} --proxy-headers --forwarded-allow-ips='*'"]

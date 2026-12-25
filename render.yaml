@@ -1,0 +1,14 @@
+# Free hosting on Render. The database is a free Neon project.
+services:
+  - type: web
+    name: smart-product-finder
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    envVars:
+      - { key: DATABASE_URL, sync: false }  # typed in on Render, never stored in Git
+      - { key: GROQ_API_KEY, sync: false }
+      - { key: SPF_LLM, value: groq }
+      # Without reranking: the free plan has a tenth of a CPU, where reranking takes several seconds
+      - { key: SPF_SEARCH_MODE, value: hybrid }
